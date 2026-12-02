@@ -1,6 +1,5 @@
 {
   "framework": "nextjs",
-  "installCommand": "cd meu-portifolio && npm install",
-  "buildCommand": "cd meu-portifolio && npm run build",
-  "outputDirectory": "meu-portifolio/.next"
+  "installCommand": "npm install",
+  "buildCommand": "npm run build"
 }
